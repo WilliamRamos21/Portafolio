@@ -1,0 +1,54 @@
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Skeleton Shimmer (bloques prehechos sombreados en carga o red lenta) */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton-block {
+  background: linear-gradient(90deg, #EBE8E3 25%, #DDD5CE 50%, #EBE8E3 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite linear;
+  border-radius: 0.5rem;
+}
+
+html.dark .skeleton-block {
+  background: linear-gradient(90deg, #20201D 25%, #2F2D29 50%, #20201D 75%);
+  background-size: 200% 100%;
+}
+
+/* Preloader fade-out */
+#preloader {
+  transition: opacity 0.45s ease, visibility 0.45s ease;
+}
+
+#preloader.preloader-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-reveal {
+  animation: fadeSlideUp 0.3s ease-out forwards;
+}
+
+@media print {
+  header, footer, #preloader { display: none !important; }
+  body { background: #ffffff !important; color: #1C1C19 !important; }
+}
