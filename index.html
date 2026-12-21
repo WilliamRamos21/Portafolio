@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio Virtual — William Ramos Noa | IESTP Antenor Orrego Espinoza</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script id="tailwind-config">
+    /** @type {import('tailwindcss').Config} */
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'accent': '#C87D14',
+            'light-primary': '#943519',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#B44C2E',
+            'light-on-primary-container': '#FFEBE6',
+            'light-secondary': '#2C685B',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#B1EFDE',
+            'light-on-secondary-container': '#336E61',
+            'light-tertiary': '#7A4900',
+            'light-on-tertiary': '#FFFFFF',
+            'light-tertiary-container': '#9C5E00',
+            'light-on-tertiary-container': '#FFECDB',
+            'light-background': '#FDF9F4',
+            'light-on-background': '#1C1C19',
+            'light-surface': '#FDF9F4',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#F7F3EE',
+            'light-surface-container': '#F1EDE8',
+            'light-surface-container-high': '#EBE8E3',
+            'light-on-surface': '#1C1C19',
+            'light-on-surface-variant': '#57423C',
+            'light-outline': '#8A726B',
+            'light-outline-variant': '#DDC0B9',
+            'dark-primary': '#FFB5A0',
+            'dark-on-primary': '#601500',
+            'dark-primary-container': '#B44C2E',
+            'dark-on-primary-container': '#FFEBE6',
+            'dark-secondary': '#96D2C2',
+            'dark-on-secondary': '#00382E',
+            'dark-secondary-container': '#115246',
+            'dark-on-secondary-container': '#88C4B4',
+            'dark-background': '#141311',
+            'dark-on-background': '#E6E2DD',
+            'dark-surface': '#141311',
+            'dark-surface-container-lowest': '#0F0E0C',
+            'dark-surface-container-low': '#1C1C19',
+            'dark-surface-container': '#20201D',
+            'dark-surface-container-high': '#2B2A27',
+            'dark-on-surface': '#E6E2DD',
+            'dark-on-surface-variant': '#DDC0B9',
+            'dark-outline-variant': '#57423C',
+          },
+          fontFamily: {
+            'display': ['"Red Hat Display"', 'sans-serif'],
+            'headline': ['"Red Hat Display"', 'sans-serif'],
+            'title': ['"Commissioner"', 'sans-serif'],
+            'body': ['"Commissioner"', 'sans-serif'],
+            'label': ['"Commissioner"', 'sans-serif'],
+            'mono': ['"Reddit Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+            'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '120ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Red+Hat+Display:wght@500;600;700&family=Reddit+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased transition-colors duration-200">
+
+  <!-- 1. ANIMACIÓN DE CARGA INICIAL (PRELOADER) -->
+  <div id="preloader" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface px-6" role="status" aria-live="polite">
+    <div class="w-full max-w-md flex flex-col items-center text-center gap-6">
+      <div class="w-24 h-24 rounded-2xl border border-light-outline-variant dark:border-dark-outline-variant bg-white p-2 flex items-center justify-center shadow-md">
+        <img src="assets/img/logo_iestp_aoe.svg" alt="Logo IESTP Antenor Orrego Espinoza" class="w-full h-full object-contain">
+      </div>
+
+      <div class="space-y-1">
+        <p class="font-mono text-label-sm uppercase tracking-widest text-light-secondary dark:text-dark-secondary">
+          IESTP Antenor Orrego Espinoza
+        </p>
+        <h2 class="font-display text-headline-md text-light-on-surface dark:text-dark-on-surface">
+          Portafolio Virtual · William Ramos Noa
+        </h2>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          Computación e Informática (APSTI) · IV Ciclo 2026-II
+        </p>
+      </div>
+
+      <div class="w-full space-y-2">
+        <div class="w-full h-2.5 bg-light-surface-container-high dark:bg-dark-surface-container-high rounded-full overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant">
+          <div id="preloader-bar" class="h-full bg-light-primary dark:bg-dark-primary rounded-full transition-all duration-150" style="width: 0%"></div>
+        </div>
+        <div class="flex items-center justify-between font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <span id="preloader-status">Cargando módulos académicos...</span>
+          <span id="preloader-percent" class="text-light-primary dark:text-dark-primary font-semibold tabular-nums">0%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- ENCABEZADO INSTITUCIONAL -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-lowest/95 backdrop-blur border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-6xl mx-auto px-5 md:px-8 py-3.5 flex items-center justify-between gap-4">
+        <button type="button" data-nav="inicio" class="flex items-center gap-3 min-w-0 text-left">
+          <div class="w-11 h-11 rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-white p-1 flex items-center justify-center flex-shrink-0 shadow-sm">
+            <img src="assets/img/logo_iestp_aoe.svg" alt="Logo IESTP Antenor Orrego Espinoza" class="w-full h-full object-contain">
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface truncate">
+              IESTP Antenor Orrego Espinoza
+            </span>
+            <span class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant truncate">
+              Portafolio Virtual · Tecnologías de la Información
+            </span>
+          </div>
+        </button>
+
+        <!-- Navegación desktop (Inicio, Sobre mí, Cursos) -->
+        <nav class="hidden md:flex items-center gap-1" aria-label="Navegación principal">
+          <button type="button" data-nav="inicio" class="nav-link px-3 py-2 rounded-md text-label-lg transition-colors">Inicio</button>
+          <button type="button" data-nav="sobre-mi" class="nav-link px-3 py-2 rounded-md text-label-lg transition-colors">Sobre mí</button>
+          <button type="button" data-nav="cursos" class="nav-link px-3 py-2 rounded-md text-label-lg transition-colors">Cursos</button>
+        </nav>
+
+        <!-- Controles derecha -->
+        <div class="flex items-center gap-2 flex-shrink-0">
+          <button id="btn-open-cv-nav" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:bg-light-primary-container font-label text-label-lg shadow-sm transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+            <span class="hidden sm:inline">Mi CV</span>
+          </button>
+
+          <button id="theme-toggle" type="button" aria-label="Cambiar tema claro u oscuro" class="inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors">
+            <span id="theme-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">dark_mode</span>
+          </button>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menú móvil -->
+      <div id="mobile-menu" class="hidden md:hidden border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest px-5 py-3 space-y-1">
+        <button type="button" data-nav="inicio" class="mobile-nav-link w-full text-left px-3 py-2 rounded-md text-label-lg">Inicio</button>
+        <button type="button" data-nav="sobre-mi" class="mobile-nav-link w-full text-left px-3 py-2 rounded-md text-label-lg">Sobre mí</button>
+        <button type="button" data-nav="cursos" class="mobile-nav-link w-full text-left px-3 py-2 rounded-md text-label-lg">Cursos y Evidencias</button>
+      </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-5 md:px-8 py-8 md:py-12">
+
+      <!-- 2. SKELETON SCREENS (UNA SILUETA DISTINTA POR CADA VISTA) -->
+      <div id="skeleton-container" class="hidden" aria-hidden="true">
+
+        <!-- Silueta 1: INICIO -->
+        <div id="skeleton-inicio" class="skeleton-view space-y-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-4">
+              <div class="skeleton-block h-7 w-52 rounded-full"></div>
+              <div class="skeleton-block h-12 w-3/4"></div>
+              <div class="space-y-2">
+                <div class="skeleton-block h-4 w-full"></div>
+                <div class="skeleton-block h-4 w-5/6"></div>
+              </div>
+              <div class="skeleton-block h-20 w-full rounded-lg"></div>
+              <div class="flex gap-3 pt-1">
+                <div class="skeleton-block h-12 w-40 rounded-md"></div>
+                <div class="skeleton-block h-12 w-40 rounded-md"></div>
+              </div>
+            </div>
+            <div class="lg:col-span-5">
+              <div class="rounded-xl border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-4 space-y-4">
+                <div class="rounded-lg p-6 flex flex-col items-center gap-3 bg-light-surface-container-low dark:bg-dark-surface-container-high">
+                  <div class="skeleton-block w-28 h-28 rounded-full"></div>
+                  <div class="skeleton-block h-5 w-44"></div>
+                  <div class="skeleton-block h-4 w-52"></div>
+                  <div class="flex gap-2 pt-2"><div class="skeleton-block h-6 w-20"></div><div class="skeleton-block h-6 w-28"></div></div>
+                </div>
+                <div class="flex justify-between">
+                  <div class="skeleton-block h-4 w-40"></div>
+                  <div class="skeleton-block h-4 w-16"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-5">
+            <div class="flex justify-between items-end pb-3 border-b border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="space-y-2"><div class="skeleton-block h-3 w-36"></div><div class="skeleton-block h-8 w-56"></div></div>
+              <div class="skeleton-block h-5 w-36"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-5 space-y-3">
+              <div class="flex justify-between"><div class="skeleton-block h-4 w-24"></div><div class="skeleton-block h-4 w-28"></div></div>
+              <div class="skeleton-block h-6 w-4/5"></div>
+              <div class="skeleton-block h-14 w-full"></div>
+              <div class="skeleton-block h-14 w-full rounded-md"></div>
+              <div class="flex items-center gap-3 pt-2">
+                <div class="skeleton-block w-10 h-10 rounded-full shrink-0"></div>
+                <div class="space-y-1.5 flex-1"><div class="skeleton-block h-3 w-12"></div><div class="skeleton-block h-4 w-3/4"></div></div>
+              </div>
+              <div class="skeleton-block h-10 w-full rounded-md"></div>
+            </div>
+            <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-5 space-y-3">
+              <div class="flex justify-between"><div class="skeleton-block h-4 w-24"></div><div class="skeleton-block h-4 w-28"></div></div>
+              <div class="skeleton-block h-6 w-4/5"></div>
+              <div class="skeleton-block h-14 w-full"></div>
+              <div class="skeleton-block h-14 w-full rounded-md"></div>
+              <div class="flex items-center gap-3 pt-2">
+                <div class="skeleton-block w-10 h-10 rounded-full shrink-0"></div>
+                <div class="space-y-1.5 flex-1"><div class="skeleton-block h-3 w-12"></div><div class="skeleton-block h-4 w-3/4"></div></div>
+              </div>
+              <div class="skeleton-block h-10 w-full rounded-md"></div>
+            </div>
+            <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-5 space-y-3">
+              <div class="flex justify-between"><div class="skeleton-block h-4 w-24"></div><div class="skeleton-block h-4 w-28"></div></div>
+              <div class="skeleton-block h-6 w-4/5"></div>
+              <div class="skeleton-block h-14 w-full"></div>
+              <div class="skeleton-block h-14 w-full rounded-md"></div>
+              <div class="flex items-center gap-3 pt-2">
+                <div class="skeleton-block w-10 h-10 rounded-full shrink-0"></div>
+                <div class="space-y-1.5 flex-1"><div class="skeleton-block h-3 w-12"></div><div class="skeleton-block h-4 w-3/4"></div></div>
+              </div>
+              <div class="skeleton-block h-10 w-full rounded-md"></div>
+            </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Silueta 2: SOBRE MÍ Y CURRÍCULUM -->
+        <div id="skeleton-sobre-mi" class="skeleton-view hidden space-y-8">
+          <div class="pb-4 border-b border-light-outline-variant dark:border-dark-outline-variant space-y-2">
+            <div class="skeleton-block h-3 w-48"></div>
+            <div class="skeleton-block h-9 w-64"></div>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-4 rounded-xl border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-6 space-y-5">
+              <div class="flex items-center gap-4">
+                <div class="skeleton-block w-16 h-16 rounded-full shrink-0"></div>
+                <div class="space-y-2 flex-1"><div class="skeleton-block h-5 w-3/4"></div><div class="skeleton-block h-3 w-1/2"></div></div>
+              </div>
+              <div class="space-y-3 pt-3 border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <div class="skeleton-block h-4 w-full"></div>
+                <div class="skeleton-block h-4 w-full"></div>
+                <div class="skeleton-block h-4 w-full"></div>
+                <div class="skeleton-block h-4 w-5/6"></div>
+              </div>
+              <div class="space-y-2 pt-3 border-t border-light-outline-variant dark:border-dark-outline-variant">
+                <div class="skeleton-block h-3 w-36"></div>
+                <div class="skeleton-block h-4 w-full"></div>
+                <div class="skeleton-block h-4 w-4/5"></div>
+              </div>
+              <div class="skeleton-block h-10 w-full rounded-md"></div>
+            </div>
+            <div class="lg:col-span-8 space-y-6">
+              <div class="rounded-xl border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-6 space-y-3">
+                <div class="skeleton-block h-6 w-48"></div>
+                <div class="skeleton-block h-4 w-full"></div>
+                <div class="skeleton-block h-4 w-5/6"></div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div class="rounded-xl border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-6 space-y-3">
+                  <div class="skeleton-block h-5 w-40"></div>
+                  <div class="skeleton-block h-4 w-full"></div>
+                  <div class="skeleton-block h-4 w-11/12"></div>
+                  <div class="skeleton-block h-4 w-4/5"></div>
+                </div>
+                <div class="rounded-xl border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-6 space-y-3">
+                  <div class="skeleton-block h-5 w-40"></div>
+                  <div class="skeleton-block h-4 w-full"></div>
+                  <div class="skeleton-block h-4 w-11/12"></div>
+                  <div class="skeleton-block h-4 w-4/5"></div>
+                </div>
+              </div>
+              <div class="rounded-xl border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-6 space-y-4">
+                <div class="skeleton-block h-5 w-48"></div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="skeleton-block h-16 w-full rounded-lg"></div>
+                  <div class="skeleton-block h-16 w-full rounded-lg"></div>
+                  <div class="skeleton-block h-16 w-full rounded-lg"></div>
+                  <div class="skeleton-block h-16 w-full rounded-lg"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Silueta 3: CURSOS DEL PORTAFOLIO -->
+        <div id="skeleton-cursos" class="skeleton-view hidden space-y-6">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-4 border-b border-light-outline-variant dark:border-dark-outline-variant">
+            <div class="space-y-2"><div class="skeleton-block h-3 w-40"></div><div class="skeleton-block h-9 w-64"></div></div>
+            <div class="flex flex-wrap gap-2">
+              <div class="skeleton-block h-8 w-24 rounded-full"></div>
+              <div class="skeleton-block h-8 w-36 rounded-full"></div>
+              <div class="skeleton-block h-8 w-32 rounded-full"></div>
+              <div class="skeleton-block h-8 w-44 rounded-full"></div>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-5 space-y-3">
+              <div class="flex justify-between"><div class="skeleton-block h-4 w-24"></div><div class="skeleton-block h-4 w-28"></div></div>
+              <div class="skeleton-block h-6 w-4/5"></div>
+              <div class="skeleton-block h-14 w-full"></div>
+              <div class="skeleton-block h-14 w-full rounded-md"></div>
+              <div class="flex items-center gap-3 pt-2">
+                <div class="skeleton-block w-10 h-10 rounded-full shrink-0"></div>
+                <div class="space-y-1.5 flex-1"><div class="skeleton-block h-3 w-12"></div><div class="skeleton-block h-4 w-3/4"></div></div>
+              </div>
+              <div class="skeleton-block h-10 w-full rounded-md"></div>
+            </div>
+            <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-5 space-y-3">
+              <div class="flex justify-between"><div class="skeleton-block h-4 w-24"></div><div class="skeleton-block h-4 w-28"></div></div>
+              <div class="skeleton-block h-6 w-4/5"></div>
+              <div class="skeleton-block h-14 w-full"></div>
+              <div class="skeleton-block h-14 w-full rounded-md"></div>
+              <div class="flex items-center gap-3 pt-2">
+                <div class="skeleton-block w-10 h-10 rounded-full shrink-0"></div>
+                <div class="space-y-1.5 flex-1"><div class="skeleton-block h-3 w-12"></div><div class="skeleton-block h-4 w-3/4"></div></div>
+              </div>
+              <div class="skeleton-block h-10 w-full rounded-md"></div>
+            </div>
+            <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-5 space-y-3">
+              <div class="flex justify-between"><div class="skeleton-block h-4 w-24"></div><div class="skeleton-block h-4 w-28"></div></div>
+              <div class="skeleton-block h-6 w-4/5"></div>
+              <div class="skeleton-block h-14 w-full"></div>
+              <div class="skeleton-block h-14 w-full rounded-md"></div>
+              <div class="flex items-center gap-3 pt-2">
+                <div class="skeleton-block w-10 h-10 rounded-full shrink-0"></div>
+                <div class="space-y-1.5 flex-1"><div class="skeleton-block h-3 w-12"></div><div class="skeleton-block h-4 w-3/4"></div></div>
+              </div>
+              <div class="skeleton-block h-10 w-full rounded-md"></div>
+            </div>
+            <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-5 space-y-3">
+              <div class="flex justify-between"><div class="skeleton-block h-4 w-24"></div><div class="skeleton-block h-4 w-28"></div></div>
+              <div class="skeleton-block h-6 w-4/5"></div>
+              <div class="skeleton-block h-14 w-full"></div>
+              <div class="skeleton-block h-14 w-full rounded-md"></div>
+              <div class="flex items-center gap-3 pt-2">
+                <div class="skeleton-block w-10 h-10 rounded-full shrink-0"></div>
+                <div class="space-y-1.5 flex-1"><div class="skeleton-block h-3 w-12"></div><div class="skeleton-block h-4 w-3/4"></div></div>
+              </div>
+              <div class="skeleton-block h-10 w-full rounded-md"></div>
+            </div>
+            <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-5 space-y-3">
+              <div class="flex justify-between"><div class="skeleton-block h-4 w-24"></div><div class="skeleton-block h-4 w-28"></div></div>
+              <div class="skeleton-block h-6 w-4/5"></div>
+              <div class="skeleton-block h-14 w-full"></div>
+              <div class="skeleton-block h-14 w-full rounded-md"></div>
+              <div class="flex items-center gap-3 pt-2">
+                <div class="skeleton-block w-10 h-10 rounded-full shrink-0"></div>
+                <div class="space-y-1.5 flex-1"><div class="skeleton-block h-3 w-12"></div><div class="skeleton-block h-4 w-3/4"></div></div>
+              </div>
+              <div class="skeleton-block h-10 w-full rounded-md"></div>
+            </div>
+            <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-5 space-y-3">
+              <div class="flex justify-between"><div class="skeleton-block h-4 w-24"></div><div class="skeleton-block h-4 w-28"></div></div>
+              <div class="skeleton-block h-6 w-4/5"></div>
+              <div class="skeleton-block h-14 w-full"></div>
+              <div class="skeleton-block h-14 w-full rounded-md"></div>
+              <div class="flex items-center gap-3 pt-2">
+                <div class="skeleton-block w-10 h-10 rounded-full shrink-0"></div>
+                <div class="space-y-1.5 flex-1"><div class="skeleton-block h-3 w-12"></div><div class="skeleton-block h-4 w-3/4"></div></div>
+              </div>
+              <div class="skeleton-block h-10 w-full rounded-md"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- VISTAS REALES DEL SITIO WEB -->
+      <div id="view-content" class="space-y-14">
+
+        <!-- VISTA 1: INICIO -->
+        <section id="view-inicio" class="view-panel flex flex-col gap-12 md:gap-16 animate-reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 flex flex-col items-start gap-5">
+              <div class="flex flex-col items-start gap-2.5">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm">
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">verified</span>
+                  Estudiante · IV Ciclo APSTI · 2026-II
+                </span>
+                <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+                  William Ramos Noa
+                </h1>
+              </div>
+
+              <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty max-w-2xl">
+                Portafolio académico orientado al desarrollo de software, administración de bases de datos, implementación de sistemas distribuidos e ingeniería de software, integrando formación técnica con ética profesional y comunicación técnica en inglés.
+              </p>
+
+              <div class="w-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-4 grid grid-cols-2 gap-4 shadow-sm">
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Unidades didácticas</span>
+                  <span class="font-title text-title-md text-light-primary dark:text-dark-primary tabular-nums">6 cursos registrados</span>
+                </div>
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Enfoque académico</span>
+                  <span class="font-title text-title-md text-light-secondary dark:text-dark-secondary">Software, BD y Sistemas</span>
+                </div>
+              </div>
+
+              <div class="w-full sm:w-auto flex flex-col sm:flex-row gap-3">
+                <button id="btn-hero-cv" type="button" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary px-5 py-3 rounded-md hover:bg-light-primary-container dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container transition-colors duration-state-change ease-state-change shadow-sm font-label text-label-lg">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+                  <span>Ver CV completo</span>
+                </button>
+                <button type="button" data-nav="cursos" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-primary dark:text-dark-primary border border-light-outline-variant dark:border-dark-outline-variant px-5 py-3 rounded-md hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high transition-colors duration-state-change ease-state-change font-label text-label-lg">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">grid_view</span>
+                  <span>Explorar cursos</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Tarjeta visual de perfil con la fotografía del estudiante -->
+            <div class="lg:col-span-5">
+              <div class="w-full bg-light-surface-container-lowest dark:bg-dark-surface-container p-4 border border-light-outline-variant dark:border-dark-outline-variant rounded-xl shadow-sm flex flex-col gap-4">
+                <div class="relative w-full rounded-lg overflow-hidden bg-gradient-to-br from-light-surface-container-low via-light-surface-container to-light-secondary-container/40 dark:from-dark-surface-container-low dark:via-dark-surface-container-high dark:to-dark-secondary-container/30 border border-light-outline-variant/60 dark:border-dark-outline-variant flex flex-col items-center justify-center p-6 text-center">
+                  <div class="w-28 h-28 rounded-full overflow-hidden border-2 border-light-primary dark:border-dark-primary shadow-md mb-3 bg-white">
+                    <img src="assets/img/william_foto.jpg" alt="Fotografía de William Ramos Noa" class="w-full h-full object-cover object-top">
+                  </div>
+                  <span class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">
+                    William Ramos Noa
+                  </span>
+                  <span class="font-mono text-label-sm text-light-secondary dark:text-dark-secondary mt-1">
+                    IESTP Antenor Orrego Espinoza
+                  </span>
+                  <div class="mt-4 flex flex-wrap items-center justify-center gap-2">
+                    <span class="px-2.5 py-1 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                      SQL &amp; BD
+                    </span>
+                    <span class="px-2.5 py-1 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                      Sistemas Distribuidos
+                    </span>
+                    <span class="px-2.5 py-1 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant font-mono text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                      Ing. de Software
+                    </span>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between px-1 text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  <span class="inline-flex items-center gap-1.5">
+                    <span class="material-symbols-outlined text-base text-light-secondary dark:text-dark-secondary" aria-hidden="true">folder_open</span>
+                    Portafolio Académico · IV Ciclo
+                  </span>
+                  <span class="font-mono">2026-II</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-light-outline-variant dark:border-dark-outline-variant pb-4">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-secondary dark:text-dark-secondary uppercase tracking-wider">
+                  Trayectoria Académica · IV Ciclo
+                </span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+                  Cursos y Proyectos
+                </h2>
+              </div>
+              <button type="button" data-nav="cursos" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline self-start md:self-auto">
+                <span>Ver todos con filtros</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+
+            <div id="home-courses-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+          </div>
+
+          <div class="rounded-xl bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-6 md:p-8 flex flex-col gap-3">
+            <span class="font-mono text-label-sm text-light-secondary dark:text-dark-secondary uppercase tracking-wider">
+              Conclusión y Cierre de Ciclo
+            </span>
+            <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">
+              Reflexión Final del IV Ciclo
+            </h3>
+            <p class="font-body text-body-md md:text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant leading-relaxed">
+              La culminación del cuarto ciclo académico en el IESTP Antenor Orrego Espinoza representa un hito significativo en mi formación en Computación e Informática. A través de las evidencias reunidas en este portafolio se articulan competencias técnicas en bases de datos, sistemas distribuidos e ingeniería de software junto con gestión ágil, inglés técnico y ética profesional.
+            </p>
+          </div>
+        </section>
+
+        <!-- VISTA 2: SOBRE MÍ, INFORMACIÓN PERSONAL Y MEDIOS DE CONTACTO -->
+        <section id="view-sobre-mi" class="view-panel hidden flex flex-col gap-8 animate-reveal">
+          <div class="border-b border-light-outline-variant dark:border-dark-outline-variant pb-4">
+            <span class="font-label text-label-sm text-light-secondary dark:text-dark-secondary uppercase tracking-wider">Presentación y Perfil Personal</span>
+            <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface mt-1">
+              Sobre mí y Currículum
+            </h1>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <aside class="lg:col-span-4">
+              <div class="rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-6 flex flex-col gap-5 shadow-sm">
+                <div class="flex items-center gap-4">
+                  <div class="w-16 h-16 rounded-full overflow-hidden border-2 border-light-primary dark:border-dark-primary flex-shrink-0 bg-white">
+                    <img src="assets/img/william_foto.jpg" alt="William Ramos Noa" class="w-full h-full object-cover object-top">
+                  </div>
+                  <div>
+                    <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">William Ramos Noa</h2>
+                    <p class="font-mono text-label-sm text-light-secondary dark:text-dark-secondary">APSTI · IV Ciclo</p>
+                  </div>
+                </div>
+
+                <dl class="space-y-3 text-body-md border-t border-light-outline-variant dark:border-dark-outline-variant pt-4">
+                  <div class="flex justify-between gap-2">
+                    <dt class="text-light-on-surface-variant dark:text-dark-on-surface-variant">Institución</dt>
+                    <dd class="font-medium text-right">IESTP Antenor Orrego E.</dd>
+                  </div>
+                  <div class="flex justify-between gap-2">
+                    <dt class="text-light-on-surface-variant dark:text-dark-on-surface-variant">Carrera</dt>
+                    <dd class="font-medium text-right">Computación e Informática</dd>
+                  </div>
+                  <div class="flex justify-between gap-2">
+                    <dt class="text-light-on-surface-variant dark:text-dark-on-surface-variant">Semestre</dt>
+                    <dd class="font-medium text-right">IV Ciclo · 2026-II</dd>
+                  </div>
+                  <div class="flex justify-between gap-2">
+                    <dt class="text-light-on-surface-variant dark:text-dark-on-surface-variant">Ubicación</dt>
+                    <dd class="font-medium text-right">Lima, Perú</dd>
+                  </div>
+                  <div class="flex justify-between gap-2">
+                    <dt class="text-light-on-surface-variant dark:text-dark-on-surface-variant">Idiomas</dt>
+                    <dd class="font-medium text-right">Español (Nativo), Inglés (En curso)</dd>
+                  </div>
+                </dl>
+
+                <!-- Medios de contacto integrados en Información Personal -->
+                <div class="border-t border-light-outline-variant dark:border-dark-outline-variant pt-4 space-y-2.5 text-body-md">
+                  <div class="font-label text-label-sm text-light-primary dark:text-dark-primary uppercase tracking-wider">Medios de Contacto</div>
+                  <div class="flex items-start gap-2 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span class="material-symbols-outlined text-base text-light-secondary dark:text-dark-secondary mt-0.5" aria-hidden="true">mail</span>
+                    <span>william.ramos.apsti@iestpantenororrego.edu.pe</span>
+                  </div>
+                  <div class="flex items-start gap-2 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span class="material-symbols-outlined text-base text-light-secondary dark:text-dark-secondary mt-0.5" aria-hidden="true">call</span>
+                    <span>+51 988 504 926</span>
+                  </div>
+                </div>
+
+                <button id="btn-sobre-cv" type="button" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary py-2.5 rounded-md font-label text-label-lg hover:bg-light-primary-container transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">print</span>
+                  <span>Ver / Imprimir CV</span>
+                </button>
+              </div>
+            </aside>
+
+            <div class="lg:col-span-8 flex flex-col gap-6">
+              <div class="rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-6 space-y-3 shadow-sm">
+                <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">Presentación Personal</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant leading-relaxed">
+                  Soy estudiante del cuarto ciclo de la carrera de Computación e Informática en el IESTP Antenor Orrego Espinoza. Me caracterizo por ser una persona responsable, proactiva, analítica y orientada a la resolución de problemas tecnológicos y organizacionales.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div class="rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-6 space-y-3 shadow-sm">
+                  <h4 class="font-title text-title-md text-light-primary dark:text-dark-primary">Competencias Técnicas</h4>
+                  <ul class="space-y-2 text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <li>• Administración y modelado de BD (SQL Server / T-SQL).</li>
+                    <li>• Análisis, diseño y especificación de software (SRS / UML).</li>
+                    <li>• Metodologías de desarrollo (Scrum / Kanban) y Java DAO.</li>
+                    <li>• Fundamentos de sistemas distribuidos y servicios web.</li>
+                  </ul>
+                </div>
+                <div class="rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-6 space-y-3 shadow-sm">
+                  <h4 class="font-title text-title-md text-light-secondary dark:text-dark-secondary">Competencias Blandas</h4>
+                  <ul class="space-y-2 text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <li>• Trabajo en equipo y liderazgo colaborativo.</li>
+                    <li>• Comunicación efectiva y pensamiento crítico.</li>
+                    <li>• Ética profesional, dignidad e integridad.</li>
+                    <li>• Adaptabilidad al cambio y aprendizaje continuo.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-6 shadow-sm">
+                <h4 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface mb-4">Plana Docente del IV Ciclo</h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-body-md">
+                  <div class="p-3 rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex items-center gap-3">
+                    <img src="assets/img/docente_aldo_farfan.jpg" alt="Mg./Ing. Aldo Farfán" class="w-12 h-12 rounded-full object-cover object-top border border-light-outline-variant flex-shrink-0 bg-white">
+                    <div>
+                      <div class="font-semibold">Mg./Ing. Aldo Farfán</div>
+                      <div class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Sistemas Distribuidos · Ing. Software</div>
+                    </div>
+                  </div>
+                  <div class="p-3 rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex items-center gap-3">
+                    <img src="assets/img/docente_gustavo_paz.jpg" alt="Mg./Ing. Gustavo Paz" class="w-12 h-12 rounded-full object-cover object-top border border-light-outline-variant flex-shrink-0 bg-white">
+                    <div>
+                      <div class="font-semibold">Mg./Ing. Gustavo Paz</div>
+                      <div class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Metodología de Desarrollo</div>
+                    </div>
+                  </div>
+                  <div class="p-3 rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex items-center gap-3">
+                    <img src="assets/img/docente_lorena_cueva.jpg" alt="Lic./Mg. Lorena Cueva" class="w-12 h-12 rounded-full object-cover object-top border border-light-outline-variant flex-shrink-0 bg-white">
+                    <div>
+                      <div class="font-semibold">Lic./Mg. Lorena Cueva</div>
+                      <div class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Inglés Técnico</div>
+                    </div>
+                  </div>
+                  <div class="p-3 rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container flex items-center justify-center flex-shrink-0">
+                      <span class="material-symbols-outlined" aria-hidden="true">school</span>
+                    </div>
+                    <div>
+                      <div class="font-semibold">Mg./Ing. Ismael Bruno &amp; Mg./Dr. Carlos Basantes</div>
+                      <div class="text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Base de Datos · Ética Profesional</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VISTA 3: CURSOS Y EVIDENCIAS (FILTRABLE) -->
+        <section id="view-cursos" class="view-panel hidden flex flex-col gap-6 animate-reveal">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-light-outline-variant dark:border-dark-outline-variant pb-4">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-secondary dark:text-dark-secondary uppercase tracking-wider">
+                Separadores y Evidencias
+              </span>
+              <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+                Cursos del Portafolio
+              </h1>
+            </div>
+
+            <div id="course-filters" class="flex flex-wrap gap-2" role="tablist" aria-label="Filtrar cursos por área">
+              <button type="button" data-filter="todos" class="filter-btn px-3.5 py-1.5 rounded-full font-label text-label-sm border transition-colors bg-light-primary text-light-on-primary border-light-primary dark:bg-dark-primary dark:text-dark-on-primary dark:border-dark-primary">
+                Todos (6)
+              </button>
+              <button type="button" data-filter="ingenieria" class="filter-btn px-3.5 py-1.5 rounded-full font-label text-label-sm border transition-colors bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high">
+                Software e Ingeniería
+              </button>
+              <button type="button" data-filter="datos" class="filter-btn px-3.5 py-1.5 rounded-full font-label text-label-sm border transition-colors bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high">
+                Datos y Sistemas
+              </button>
+              <button type="button" data-filter="transversal" class="filter-btn px-3.5 py-1.5 rounded-full font-label text-label-sm border transition-colors bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high">
+                Formación Complementaria
+              </button>
+            </div>
+          </div>
+
+          <div id="cursos-full-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- PIE DE PÁGINA INSTITUCIONAL -->
+    <footer class="bg-light-surface-container-low dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant mt-6">
+      <div class="max-w-6xl mx-auto px-5 md:px-8 py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <span class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          IESTP Antenor Orrego Espinoza
+        </span>
+        <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          Portafolio Virtual · William Ramos Noa · 2026
+        </span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- MODAL DE DETALLE DE CURSO / CV -->
+  <div id="app-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/50 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="w-full max-w-3xl bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-xl shadow-xl overflow-hidden flex flex-col max-h-[90vh]">
+      <div class="px-6 py-4 border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-4 bg-light-surface-container-low dark:bg-dark-surface-container-high">
+        <div class="flex flex-col min-w-0">
+          <span id="modal-eyebrow" class="font-mono text-label-sm text-light-secondary dark:text-dark-secondary"></span>
+          <h3 id="modal-title" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface truncate"></h3>
+        </div>
+        <button id="modal-close" type="button" aria-label="Cerrar ventana" class="w-9 h-9 rounded-md inline-flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="modal-body" class="p-6 overflow-y-auto space-y-4 font-body text-body-md text-light-on-surface dark:text-dark-on-surface"></div>
+      <div class="px-6 py-3.5 border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-high flex justify-end gap-2">
+        <button id="modal-print-btn" type="button" class="hidden px-4 py-2 rounded-md border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg hover:bg-light-surface-container transition-colors">
+          Imprimir CV
+        </button>
+        <button id="modal-close-footer" type="button" class="px-4 py-2 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+          Cerrar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX PARA VER IMÁGENES COMPLETAS -->
+  <div id="img-lightbox" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm">
+    <button id="lightbox-close" type="button" aria-label="Cerrar imagen ampliada" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/15 text-white hover:bg-white/25 flex items-center justify-center">
+      <span class="material-symbols-outlined" aria-hidden="true">close</span>
+    </button>
+    <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl">
+  </div>
+
+  <script defer src="assets/js/data/cursos.js"></script>
+  <script defer src="assets/js/components/preloader.js"></script>
+  <script defer src="assets/js/components/courseCard.js"></script>
+  <script defer src="assets/js/components/modal.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</body>
+</html>
